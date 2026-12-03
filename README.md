@@ -80,7 +80,7 @@ CSS-in-JS — what is it and where used?
 
 JavaScript Interview Questions
 
-Basic
+Basic    
 
 Difference between var, let, const.
 
